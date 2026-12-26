@@ -1,0 +1,21 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="56dp" android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="false">
+    <FrameLayout android:id="@+id/header_time" android:layout_width="@dimen/hour_time_width" android:layout_height="match_parent" android:contentDescription="@string/header_time">
+        <ImageView android:layerType="software" android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="top|center_horizontal" android:src="@drawable/ic_time" android:importantForAccessibility="no" />
+        <TextView style="@style/MutedText" android:layout_width="match_parent" android:layout_height="32dp" android:layout_gravity="bottom" android:gravity="center" android:textColor="@color/time" android:text="@string/unit_hour" android:importantForAccessibility="no" />
+    </FrameLayout>
+    <FrameLayout android:id="@+id/header_condition" android:layout_width="@dimen/hour_condition_width" android:layout_height="match_parent" android:contentDescription="@string/header_condition">
+        <ImageView android:layerType="software" android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="top|center_horizontal" android:src="@drawable/ic_condition" android:importantForAccessibility="no" />
+    </FrameLayout>
+    <FrameLayout android:id="@+id/header_rain" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:contentDescription="@string/header_weather">
+        <ImageView android:layerType="software" android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="top|center_horizontal" android:src="@drawable/ic_rain" android:importantForAccessibility="no" />
+        <TextView style="@style/MutedText" android:layout_width="match_parent" android:layout_height="32dp" android:layout_gravity="bottom" android:gravity="center" android:textColor="@color/rain" android:text="@string/unit_precipitation" android:importantForAccessibility="no" />
+    </FrameLayout>
+    <FrameLayout android:id="@+id/header_temperature" android:layout_width="@dimen/hour_temperature_width" android:layout_height="match_parent" android:contentDescription="@string/header_temperature">
+        <ImageView android:layerType="software" android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="top|center_horizontal" android:src="@drawable/ic_temperature" android:importantForAccessibility="no" />
+        <TextView style="@style/MutedText" android:layout_width="match_parent" android:layout_height="32dp" android:layout_gravity="bottom" android:gravity="center" android:textColor="@color/sky" android:text="@string/unit_celsius" android:importantForAccessibility="no" />
+    </FrameLayout>
+    <FrameLayout android:id="@+id/header_wind" android:layout_width="@dimen/hour_wind_width" android:layout_height="match_parent" android:contentDescription="@string/header_wind">
+        <ImageView android:layerType="software" android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="top|center_horizontal" android:src="@drawable/ic_wind" android:importantForAccessibility="no" />
+        <TextView style="@style/MutedText" android:layout_width="match_parent" android:layout_height="32dp" android:layout_gravity="bottom" android:gravity="center" android:textColor="@color/wind" android:text="@string/unit_wind" android:importantForAccessibility="no" />
+    </FrameLayout>
+</LinearLayout>

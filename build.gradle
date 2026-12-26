@@ -1,0 +1,44 @@
+plugins {
+    id 'com.android.application' version '8.6.1'
+}
+
+layout.buildDirectory = file(System.getenv('MAX_WEATHER_BUILD_DIR') ?: 'E:/Codex/build-cache/MaxWeather/build')
+
+android {
+    namespace 'ru.maxweather'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'ru.maxweather'
+        minSdk 27
+        targetSdk 35
+        versionCode 13
+        versionName '1.12'
+        testInstrumentationRunner 'android.test.InstrumentationTestRunner'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (System.getenv('MAX_WEATHER_KEYSTORE')) {
+                signingConfig signingConfigs.create('localRelease') {
+                    storeFile file(System.getenv('MAX_WEATHER_KEYSTORE'))
+                    storePassword System.getenv('MAX_WEATHER_STORE_PASSWORD')
+                    keyAlias 'maxweather'
+                    keyPassword System.getenv('MAX_WEATHER_STORE_PASSWORD')
+                }
+            }
+        }
+    }
+    lint { abortOnError true }
+}
+
+dependencies {
+    implementation 'androidx.viewpager2:viewpager2:1.1.0'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20240303'
+}

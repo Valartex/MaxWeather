@@ -1,0 +1,11 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:paddingStart="20dp" android:paddingEnd="20dp" android:scrollbars="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="12dp">
+        <TextView android:id="@+id/day_title" style="@style/BodyText" android:layout_width="match_parent" android:textSize="22sp" android:textColor="@color/time" android:textStyle="bold" android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="16sp" android:autoSizeMaxTextSize="22sp" android:autoSizeStepGranularity="1sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="76dp" android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="false" android:layout_marginTop="12dp">
+            <TextView android:id="@+id/day_temperatures" style="@style/BodyText" android:layout_width="0dp" android:layout_weight="1" android:gravity="center" android:textSize="64sp" android:fontFamily="sans-serif-light" android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="28sp" android:autoSizeMaxTextSize="64sp" android:autoSizeStepGranularity="1sp" />
+            <ru.maxweather.WeatherIconView android:id="@+id/day_icon" android:layout_width="64dp" android:layout_height="64dp" android:layout_marginStart="8dp" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <ru.maxweather.DottedDividerView android:layout_width="match_parent" android:layout_height="2dp" android:layout_marginTop="12dp" android:layout_marginBottom="12dp" android:alpha="0.65" android:importantForAccessibility="no" />
+        <TextView android:id="@+id/day_narrative" style="@style/BodyText" android:layout_width="match_parent" android:lineSpacingExtra="2dp" />
+    </LinearLayout>
+</ScrollView>

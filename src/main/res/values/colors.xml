@@ -1,0 +1,13 @@
+<resources>
+    <color name="background">#080F1C</color>
+    <color name="surface">#132137</color>
+    <color name="text">#F3F7FF</color>
+    <color name="muted">#B8C8DF</color>
+    <color name="accent">#6DDACF</color>
+    <color name="rain">#77B6FF</color>
+    <color name="cold">#7EBCFF</color>
+    <color name="warm">#FF9B8F</color>
+    <color name="wind">#8BDCC5</color>
+    <color name="sky">#F4D28A</color>
+    <color name="time">#C6C2F7</color>
+</resources>

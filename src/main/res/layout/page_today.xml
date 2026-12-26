@@ -1,0 +1,6 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="20dp" android:paddingEnd="20dp" android:orientation="vertical" android:contentDescription="@string/next_24_hours">
+    <include layout="@layout/hour_header" />
+    <ScrollView android:id="@+id/hour_scroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:scrollbars="vertical">
+        <LinearLayout android:id="@+id/hour_rows" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="8dp" />
+    </ScrollView>
+</LinearLayout>

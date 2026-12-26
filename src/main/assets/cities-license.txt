@@ -1,0 +1,9 @@
+Названия и координаты населённых пунктов: GeoNames, CC BY 4.0.
+Источник: https://download.geonames.org/export/dump/cities5000.zip
+Русские названия: https://download.geonames.org/export/dump/alternateNamesV2.zip
+https://www.geonames.org/
+https://creativecommons.org/licenses/by/4.0/
+
+Справочник взят из локального проекта Max Launcher. Формат изменён:
+удалены суффиксы кодов стран, сохранены сортировка по широте и точность
+координат 0,01 градуса. Содержит 64 546 населённых пунктов.

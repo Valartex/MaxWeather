@@ -1,0 +1,10 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:paddingStart="20dp" android:paddingEnd="20dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:paddingBottom="16dp">
+        <TextView android:id="@+id/status" style="@style/MutedText" android:layout_width="match_parent" android:gravity="center" android:accessibilityLiveRegion="polite" />
+        <ru.maxweather.WeatherIconView android:layout_width="72dp" android:layout_height="72dp" android:importantForAccessibility="no" />
+        <TextView style="@style/BodyText" android:text="@string/welcome_title" android:textSize="24sp" android:gravity="center" android:layout_marginTop="8dp" />
+        <TextView style="@style/MutedText" android:text="@string/welcome_text" android:gravity="center" android:layout_marginTop="8dp" />
+        <Button android:id="@+id/use_location" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:textSize="18sp" android:text="@string/automatic" android:textAllCaps="false" android:layout_marginTop="12dp" />
+        <Button android:id="@+id/choose_city" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:textSize="18sp" android:text="@string/manual_city" android:textAllCaps="false" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,6 @@
+<resources>
+    <dimen name="hour_time_width">56dp</dimen>
+    <dimen name="hour_condition_width">28dp</dimen>
+    <dimen name="hour_temperature_width">60dp</dimen>
+    <dimen name="hour_wind_width">64dp</dimen>
+</resources>

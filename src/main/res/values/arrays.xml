@@ -1,0 +1,10 @@
+<resources>
+    <string-array name="wind_directions">
+        <item>С</item><item>СВ</item><item>В</item><item>ЮВ</item>
+        <item>Ю</item><item>ЮЗ</item><item>З</item><item>СЗ</item>
+    </string-array>
+    <string-array name="wind_direction_origin">
+        <item>с севера</item><item>с северо-востока</item><item>с востока</item><item>с юго-востока</item>
+        <item>с юга</item><item>с юго-запада</item><item>с запада</item><item>с северо-запада</item>
+    </string-array>
+</resources>
